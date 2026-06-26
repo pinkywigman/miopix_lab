@@ -1,0 +1,104 @@
+invariant-bestiary/
+│
+├── README.md
+│
+├── 00_meta/
+│   ├── invariant-definition.md
+│   ├── methodology.md
+│   ├── taxonomy.md
+│   └── synergy-map.md
+│
+├── 01_biological-invariants/
+│   ├── molecular/
+│   │   ├── genetic-code.md
+│   │   ├── ribosome.md
+│   │   ├── atp-synthase.md
+│   │   ├── dna-helix.md
+│   │   ├── histone-octamer.md
+│   │   └── krebs-cycle.md
+│   │
+│   ├── structural/
+│   │   ├── lipid-bilayer.md
+│   │   ├── cytoskeleton.md
+│   │   ├── bilateral-symmetry.md
+│   │   └── fractal-transport.md
+│   │
+│   ├── computational/
+│   │   ├── neuron.md
+│   │   ├── immune-recognition.md
+│   │   ├── sensorimotor-loop.md
+│   │   └── evolution.md
+│
+├── 02_creature-invariants/
+│   ├── amphibious/
+│   │   ├── fishing-spider.md
+│   │   ├── crocodilian.md
+│   │   ├── mudskipper.md
+│   │   └── sea-snake.md
+│   │
+│   ├── soft-intelligence/
+│   │   ├── octopus.md
+│   │   ├── cuttlefish.md
+│   │   └── squid.md
+│   │
+│   ├── ballistic-mechanics/
+│   │   ├── mantis-shrimp.md
+│   │   ├── trap-jaw-ant.md
+│   │   └── giant-centipede.md
+│   │
+│   ├── extreme-survivors/
+│   │   ├── tardigrade.md
+│   │   ├── lobster.md
+│   │   └── horseshoe-crab.md
+│   │
+│   ├── chemical-intelligence/
+│   │   ├── cone-snail.md
+│   │   └── scorpion.md
+│
+├── 03_engineering-invariants/
+│   ├── stress-engineering.md
+│   ├── minimal-surfaces.md
+│   ├── topology-constraints.md
+│   ├── energy-density.md
+│   └── discrete-design.md
+│
+├── 04_synergies/
+│   ├── s-tier/
+│   │   ├── evolutionary-immune-alignment.md
+│   │   ├── fractal-decoherence-shields.md
+│   │   └── artificial-metabolism.md
+│   │
+│   ├── a-tier/
+│   │   ├── self-evolving-archives.md
+│   │   ├── self-translating-anomaly-detectors.md
+│   │   └── positional-self-assembling-robots.md
+│   │
+│   ├── b-tier/
+│   │   ├── metabolic-swarms.md
+│   │   └── semantic-topological-memory.md
+│   │
+│   └── c-tier/
+│       └── self-compartmentalizing-infrastructure.md
+│
+└── 05_applications/
+    ├── robotics/
+    │   ├── multi-terrain-robots.md
+    │   ├── soft-robotics.md
+    │   ├── regenerative-robots.md
+    │   └── swarm-collectives.md
+    │
+    ├── ai-llm/
+    │   ├── sparse-computation.md
+    │   ├── immune-anomaly-detection.md
+    │   ├── evolutionary-training.md
+    │   └── grounded-architectures.md
+    │
+    ├── materials/
+    │   ├── nacre-inspired.md
+    │   ├── cavitation-resistant.md
+    │   └── pressure-vessel-designs.md
+    │
+    └── energy/
+        ├── artificial-photosynthesis.md
+        ├── metabolic-chips.md
+        └── fractal-grids.md
